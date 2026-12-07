@@ -31,7 +31,7 @@ const CONFIG = {
   ],
 
   // Quantas perguntas tem cada simulado.
-  perguntasPorSimulado: 10
+  perguntasPorSimulado: 5
 
 };
 
